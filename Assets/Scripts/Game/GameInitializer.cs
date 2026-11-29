@@ -16,9 +16,10 @@ namespace Gameson.BalloonPost.Game
         private readonly PostalBalloon _balloonPrefab;
         private readonly CameraStackController _cameras;
         private readonly LevelFlow _flow;
+        private readonly GameConfig _config;
 
         public GameInitializer(DiContainer container, LevelsService levels, GameView view,
-            PostalBalloon balloonPrefab, CameraStackController cameras, LevelFlow flow)
+            PostalBalloon balloonPrefab, CameraStackController cameras, LevelFlow flow, GameConfig config)
         {
             _container = container;
             _levels = levels;
@@ -26,6 +27,7 @@ namespace Gameson.BalloonPost.Game
             _balloonPrefab = balloonPrefab;
             _cameras = cameras;
             _flow = flow;
+            _config = config;
         }
 
         public void Init(int number)
@@ -41,6 +43,9 @@ namespace Gameson.BalloonPost.Game
             var balloon = _container.InstantiatePrefabForComponent<PostalBalloon>(_balloonPrefab,
                 layout.SpawnPoint.position, Quaternion.identity, layout.transform);
             _flow.Prepare(number, total, layout, balloon);
+            var ground = layout.GetComponentsInChildren<SoftGround>();
+            if (ground.Length > 0)
+                layout.gameObject.AddComponent<GroundDigInput>().Init(ground, _view.Camera, _flow, _config.DigRadius);
         }
     }
 }

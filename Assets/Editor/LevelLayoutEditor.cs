@@ -1,5 +1,7 @@
 using Gameson.BalloonPost.Shared.Levels;
 using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
 
 namespace Gameson.BalloonPost.Editor
 {
@@ -14,6 +16,12 @@ namespace Gameson.BalloonPost.Editor
                 EditorGUILayout.LabelField("Писем на маршруте", $"{letters} / {LevelLayout.MaxLetters}");
             else
                 EditorGUILayout.HelpBox(error, MessageType.Error);
+            if (GUILayout.Button("Открыть конструктор уровней"))
+            {
+                if (EditorUtility.IsPersistent(level))
+                    PrefabStageUtility.OpenPrefab(AssetDatabase.GetAssetPath(level));
+                LevelBuilderWindow.Open();
+            }
         }
     }
 }

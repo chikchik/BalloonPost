@@ -15,7 +15,12 @@ namespace Gameson.BalloonPost.Game
         [Min(0.01f)]
         [SerializeField] private float _liftForce = 1.3f;
 
+        [Tooltip("Radius of the player's digging brush, in world units.")]
+        [Min(0.05f)]
+        [SerializeField] private float _digRadius = 0.85f;
+
         public float AscentSpeed => Mathf.Max(MinimumAscentSpeed, _ascentSpeed);
         public float LiftForce => _liftForce;
+        public float DigRadius => Mathf.Max(0.05f, _digRadius);
     }
 }

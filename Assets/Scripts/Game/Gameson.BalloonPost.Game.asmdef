@@ -9,6 +9,7 @@
     "UniTask",
     "DOTweenAssembly",
     "Unity.InputSystem",
+    "Unity.Collections",
     "UnityEngine.UI",
     "Unity.TextMeshPro",
     "Infrastructure",
