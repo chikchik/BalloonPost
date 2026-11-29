@@ -2,11 +2,13 @@ using Zenject;
 
 namespace Gameson.BalloonPost.App.Installers
 {
-    public sealed class AppInstaller : MonoInstaller
+    internal sealed class AppInstaller : MonoInstaller
     {
         public override void InstallBindings()
         {
-            Container.BindInterfacesTo<AppStartup>().AsSingle();
+            Container.Bind<AppLoader>().AsSingle();
+            Container.BindInterfacesTo<AppStates>().AsSingle();
+            Container.BindInitializableExecutionOrder<AppStates>(10);
         }
     }
 }

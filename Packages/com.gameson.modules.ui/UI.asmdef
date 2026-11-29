@@ -1,0 +1,25 @@
+{
+    "name": "UI",
+    "rootNamespace": "",
+    "references": [
+        "Zenject",
+        "Unity.TextMeshPro",
+        "Infrastructure",
+        "Sounds"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.ugui",
+            "expression": "2.6.0",
+            "define": "UGUI_2_6_OR_NEWER"
+        }
+    ],
+    "noEngineReferences": false
+}

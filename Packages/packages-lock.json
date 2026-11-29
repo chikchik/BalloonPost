@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "com.besty.unity-skills": {
-      "version": "https://github.com/Besty0728/Unity-Skills.git?path=/SkillsForUnity#v2.9.1",
+      "version": "https://github.com/Besty0728/Unity-Skills.git?path=/SkillsForUnity#v3.0.4",
       "depth": 0,
       "source": "git",
       "dependencies": {
@@ -10,7 +10,7 @@
         "com.unity.timeline": "1.7.7",
         "com.unity.ugui": "1.0.0"
       },
-      "hash": "f4daf24ebfe34907e8a0942f95d14401324cda64"
+      "hash": "e14ec13952d2dfcf4a4c2450fcbc17728f8baa08"
     },
     "com.cysharp.unitask": {
       "version": "2.5.11",
@@ -33,6 +33,18 @@
     },
     "com.gameson.modules.infrastructure": {
       "version": "file:com.gameson.modules.infrastructure",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
+    "com.gameson.modules.sounds": {
+      "version": "file:com.gameson.modules.sounds",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
+    "com.gameson.modules.ui": {
+      "version": "file:com.gameson.modules.ui",
       "depth": 0,
       "source": "embedded",
       "dependencies": {}

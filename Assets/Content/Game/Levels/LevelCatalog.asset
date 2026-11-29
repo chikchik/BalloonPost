@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44677238c5431424bb5a2967b25f3348, type: 3}
+  m_Name: LevelCatalog
+  m_EditorClassIdentifier: Gameson.BalloonPost.Shared::Gameson.BalloonPost.Shared.Levels.LevelCatalog
+  _levels:
+  - {fileID: 11400000, guid: fa59d472a6f3cfa47a34bf292e88afd6, type: 2}
+  - {fileID: 11400000, guid: c32651378e22d8349b33673508e3122f, type: 2}
+  - {fileID: 11400000, guid: 5948f1213123d2d4e9f2e38c53dd992e, type: 2}

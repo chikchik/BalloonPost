@@ -7,6 +7,7 @@ namespace Gameson.BalloonPost.App
     {
         private void Awake()
         {
+            Application.targetFrameRate = 60;
             ProjectContext.Instance.EnsureIsInitialized();
         }
     }

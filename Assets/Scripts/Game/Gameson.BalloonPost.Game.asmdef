@@ -8,6 +8,12 @@
     "Zenject",
     "UniTask",
     "DOTweenAssembly",
-    "Unity.InputSystem"
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "Infrastructure",
+    "UI",
+    "Gameson.BalloonPost.Shared",
+    "Unity.RenderPipelines.Universal.Runtime"
   ]
 }

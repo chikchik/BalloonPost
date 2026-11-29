@@ -1,0 +1,11 @@
+{
+  "name": "com.gameson.modules.sounds",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "displayName": "Sounds",
+  "description": "Sounds",
+  "author": {
+    "name": "Gameson"
+  },
+  "_fingerprint": "3e1449d5f829a7e2865c37d81e4df16a625d8075"
+}

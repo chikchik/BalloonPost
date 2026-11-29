@@ -1,0 +1,11 @@
+{
+  "name": "com.gameson.modules.ui",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "displayName": "UI",
+  "description": "UI",
+  "author": {
+    "name": "Gameson"
+  },
+  "_fingerprint": "52085e792db2761e612149d4aa5f6666664aa0bc"
+}

@@ -6,6 +6,11 @@
   "references": [
     "Zenject",
     "UniTask",
-    "Infrastructure"
+    "Infrastructure",
+    "UI",
+    "Gameson.BalloonPost.Shared",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "DOTweenAssembly"
   ]
 }
