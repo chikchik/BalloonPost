@@ -1,0 +1,13 @@
+{
+  "autoReferenced": true,
+  "name": "Gameson.BalloonPost.Game",
+  "rootNamespace": "Gameson.BalloonPost.Game",
+  "includePlatforms": [],
+  "references": [
+    "Gameson.BalloonPost.App",
+    "Zenject",
+    "UniTask",
+    "DOTweenAssembly",
+    "Unity.InputSystem"
+  ]
+}

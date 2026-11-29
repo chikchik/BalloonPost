@@ -1,0 +1,11 @@
+{
+  "name": "com.gameson.external.zenject",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "displayName": "Zenject",
+  "description": "Zenject",
+  "author": {
+    "name": "Gameson"
+  },
+  "_fingerprint": "a0a6950aad7538b2f2897bd34ccd896275096f45"
+}

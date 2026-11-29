@@ -1,0 +1,11 @@
+{
+  "name": "com.gameson.external.dotween",
+  "version": "1.2.765",
+  "unity": "2022.3",
+  "displayName": "DOTween",
+  "description": "DOTween",
+  "author": {
+    "name": "Gameson"
+  },
+  "_fingerprint": "02272b52ff33a4c380aeee8c03023bc1ff64b0d6"
+}

@@ -1,0 +1,30 @@
+# Все текстовые файлы хранятся и выгружаются с LF (docs/codestyle.md, docs/decisions/0001-code-conventions.md).
+* text=auto eol=lf
+
+# Бинарные ассеты не нормализуются.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.gif binary
+*.exr binary
+*.hdr binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.fbx binary
+*.dll binary
+*.so binary
+*.a binary
+*.aar binary
+*.jar binary
+*.zip binary
+*.unitypackage binary
+*.bytes binary
+*.pdf binary

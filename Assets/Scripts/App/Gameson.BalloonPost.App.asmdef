@@ -1,0 +1,11 @@
+{
+  "autoReferenced": true,
+  "name": "Gameson.BalloonPost.App",
+  "rootNamespace": "Gameson.BalloonPost.App",
+  "includePlatforms": [],
+  "references": [
+    "Zenject",
+    "UniTask",
+    "Infrastructure"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "com.gameson.modules.infrastructure",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "displayName": "Infrastructure",
+  "description": "Infrastructure",
+  "author": {
+    "name": "Gameson"
+  },
+  "_fingerprint": "a9bd8886b25c978007b64ed53ab229dee79e1dbc"
+}
